@@ -1,0 +1,5 @@
+{
+  "name": "Nextcloud RTL Styler",
+  "description": "A browser utility to apply RTL (Right-to-Left) text direction to paragraph elements on Nextcloud instances, improving readability for mixed Persian and English content.",
+  "requestFramePermissions": []
+}
