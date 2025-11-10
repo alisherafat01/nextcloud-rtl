@@ -5,7 +5,9 @@
   "description": "Applies RTL styling to paragraphs on a specific Nextcloud domain for better readability.",
   "permissions": [
     "storage",
-    "scripting"
+    "scripting",
+    "tabs",
+    "activeTab"
   ],
   "host_permissions": [
     "https://nextcloud.apg-co.ir/*"
